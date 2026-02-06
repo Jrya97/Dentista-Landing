@@ -1,0 +1,97 @@
+---
+const services = [
+  {
+    icon: "💎",
+    title: "Estética Dental",
+    description:
+      "Diseño de sonrisa, carillas de porcelana y blanqueamiento para una sonrisa radiante.",
+    color: "bg-blue-50 text-blue-600",
+  },
+  {
+    icon: "🦷",
+    title: "Implantes Dentales",
+    description:
+      "Recupera la funcionalidad y estética con implantes de titanio de última generación.",
+    color: "bg-teal-50 text-teal-600",
+  },
+  {
+    icon: "✨",
+    title: "Ortodoncia Invisible",
+    description:
+      "Alineadores transparentes y cómodos para corregir tu mordida sin que nadie lo note.",
+    color: "bg-purple-50 text-purple-600",
+  },
+  {
+    icon: "🛡️",
+    title: "Odontología Preventiva",
+    description:
+      "Limpiezas profundas y revisiones periódicas para mantener tu salud bucal intacta.",
+    color: "bg-green-50 text-green-600",
+  },
+  {
+    icon: "👶",
+    title: "Odontopediatría",
+    description:
+      "Atención especial y delicada para los más pequeños, creando hábitos saludables desde el inicio.",
+    color: "bg-orange-50 text-orange-600",
+  },
+  {
+    icon: "🔬",
+    title: "Endodoncia",
+    description:
+      "Tratamiento de conductos sin dolor para salvar tus dientes naturales.",
+    color: "bg-indigo-50 text-indigo-600",
+  },
+];
+---
+
+<section id="servicios" class="py-24 bg-surface relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <h2
+        class="text-primary font-semibold tracking-wide uppercase text-sm mb-3"
+      >
+        Nuestros Tratamientos
+      </h2>
+      <h3 class="text-4xl font-bold text-text mb-6">
+        Cuidado integral para toda la familia
+      </h3>
+      <p class="text-xl text-muted">
+        Combinamos experiencia clínica con tecnología avanzada para ofrecerte
+        los mejores resultados.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {
+        services.map((service) => (
+          <div class="group p-8 rounded-3xl border border-gray-100 bg-white hover:border-transparent hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 cursor-pointer">
+            <div
+              class={`size-14 rounded-2xl ${service.color} flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform duration-300`}
+            >
+              {service.icon}
+            </div>
+            <h4 class="text-xl font-bold text-text mb-3">{service.title}</h4>
+            <p class="text-muted leading-relaxed">{service.description}</p>
+            <div class="mt-6 flex items-center text-primary font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0">
+              <span>Saber más</span>
+              <svg
+                class="w-4 h-4 ml-2"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                />
+              </svg>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
